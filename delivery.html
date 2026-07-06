@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPA AutoTechPro | Confirmacion</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <main class="container-hud" style="min-height: 80vh; display: flex; align-items: center; justify-content: center;">
+        <section class="tech-panel" style="text-align: center; max-width: 600px; padding: 4rem 2rem;">
+            <div style="width: 80px; height: 80px; border: 2px solid var(--opa-neon-red); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; box-shadow: var(--glow-red);">
+                <span style="font-size: 2.5rem; color: var(--opa-neon-red);">+</span>
+            </div>
+            
+            <h1 style="font-size: 2rem; margin-bottom: 1rem;">CITA REGISTRADA</h1>
+            <div class="neon-line" style="max-width: 300px; margin: 1.5rem auto;"></div>
+            
+            <p style="color: var(--opa-grey); font-size: 1.1rem; margin-bottom: 2rem;">
+                Su solicitud ha sido procesada exitosamente.<br>
+                Un agente OPA se pondra en contacto en las proximas 2 horas.
+            </p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <button class="btn-opa" onclick="window.location.href='index.html'">VOLVER AL INICIO</button>
+                <button class="btn-opa" style="border-color: var(--opa-silver); color: var(--opa-silver);" onclick="window.print()">IMPRIMIR COMPROBANTE</button>
+            </div>
+        </section>
+    </main>
+    
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

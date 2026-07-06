@@ -1,0 +1,104 @@
+﻿<header class="hud-header" style="background-image: url('../assets/img/ui/header.png'); background-size: cover; background-position: center; position: relative; overflow: hidden;">
+    <!-- Overlay para mejorar legibilidad -->
+    <div style="position: absolute; inset: 0; background: rgba(5,6,10,0.85); z-index: 1;"></div>
+    
+    <!-- Líneas de neón decorativas -->
+    <div style="position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--opa-neon-red), transparent); z-index: 2;"></div>
+    <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--opa-dark-red), transparent); z-index: 2;"></div>
+    
+    <!-- Contenido principal -->
+    <div class="header-content" style="position: relative; z-index: 3; max-width: 1400px; margin: 0 auto; padding: 1rem 2rem;">
+        
+        <!-- Top Bar - Información -->
+        <div class="top-info" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(215,21,19,0.3);">
+            <div class="left-info" style="display: flex; gap: 2rem; align-items: center;">
+                <span style="color: var(--opa-silver); font-family: var(--font-display); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">
+                    <i class="fas fa-microchip" style="color: var(--opa-neon-red); margin-right: 0.5rem;"></i>
+                    DIAGNÓSTICO COMPUTARIZADO
+                </span>
+                <span style="color: var(--opa-grey); font-family: var(--font-display); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">
+                    <i class="fas fa-truck-monster" style="color: var(--opa-neon-red); margin-right: 0.5rem;"></i>
+                    SERVICIO ESPECIALIZADO
+                </span>
+            </div>
+            
+            <div class="right-info" style="display: flex; gap: 2rem; align-items: center;">
+                <span style="color: var(--opa-silver); font-family: var(--font-display); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">
+                    <i class="fas fa-star" style="color: var(--opa-neon-red); margin-right: 0.5rem;"></i>
+                    OPA AUTOTECHPRO
+                </span>
+                <span style="color: var(--opa-grey); font-family: var(--font-display); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">
+                    <i class="fas fa-cog fa-spin" style="color: var(--opa-neon-red); margin-right: 0.5rem; animation: rotate 4s linear infinite;"></i>
+                    DESDE 2020
+                </span>
+            </div>
+        </div>
+        
+        <!-- Main Header - Logo y Navegación -->
+        <div class="main-header" style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+            <!-- Logo -->
+            <div class="logo-container" style="display: flex; align-items: center; gap: 1rem;">
+                <img src="../assets/img/ui/logo_opa_autotechpro.png" 
+                     alt="OPA AutoTechPro" 
+                     style="height: 80px; width: auto; filter: drop-shadow(0 0 10px rgba(215,21,19,0.5));">
+                <div class="brand-text" style="display: flex; flex-direction: column;">
+                    <span class="opa-metal-text" style="font-size: 2.5rem; font-weight: 700; letter-spacing: 3px;">OPA</span>
+                    <span class="opa-neon-text" style="font-size: 1rem; letter-spacing: 2px; text-transform: uppercase;">AutoTechPro</span>
+                </div>
+            </div>
+            
+            <!-- Navegación -->
+            <nav class="tech-nav" style="display: flex; gap: 2rem; align-items: center;">
+                <a href="index/home.html" class="nav-link active" style="font-family: var(--font-display); font-size: 0.9rem; color: var(--opa-silver); text-decoration: none; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; padding: 0.5rem 1rem; border: 1px solid transparent;">
+                    <i class="fas fa-home" style="margin-right: 0.5rem; color: var(--opa-neon-red);"></i>
+                    INICIO
+                </a>
+                <a href="servicios/mecanica-general.html" class="nav-link" style="font-family: var(--font-display); font-size: 0.9rem; color: var(--opa-grey); text-decoration: none; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; padding: 0.5rem 1rem; border: 1px solid transparent;">
+                    <i class="fas fa-wrench" style="margin-right: 0.5rem;"></i>
+                    SERVICIOS
+                </a>
+                <a href="galeria/taller.html" class="nav-link" style="font-family: var(--font-display); font-size: 0.9rem; color: var(--opa-grey); text-decoration: none; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; padding: 0.5rem 1rem; border: 1px solid transparent;">
+                    <i class="fas fa-images" style="margin-right: 0.5rem;"></i>
+                    GALERÍA
+                </a>
+                <a href="index/contacto.html" class="nav-link" style="font-family: var(--font-display); font-size: 0.9rem; color: var(--opa-grey); text-decoration: none; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; padding: 0.5rem 1rem; border: 1px solid transparent;">
+                    <i class="fas fa-envelope" style="margin-right: 0.5rem;"></i>
+                    CONTACTO
+                </a>
+                <button class="btn-opa btn-install" 
+                        onclick="window.location.href='funnel.html'"
+                        style="background: var(--opa-neon-red); color: var(--opa-black); border: 2px solid var(--opa-neon-red); padding: 0.75rem 2rem; font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 0 15px rgba(215,21,19,0.4);">
+                    <i class="fas fa-calendar-check" style="margin-right: 0.5rem;"></i>
+                    AGENDAR CITA
+                </button>
+            </nav>
+        </div>
+    </div>
+    
+    <!-- Animación de rotación para el icono -->
+    <style>
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .nav-link:hover {
+            color: var(--opa-silver);
+            border-color: var(--opa-neon-red);
+            text-shadow: 0 0 8px var(--opa-neon-red);
+        }
+        
+        .nav-link.active {
+            color: var(--opa-silver);
+            border-color: var(--opa-neon-red);
+            background: rgba(215,21,19,0.1);
+        }
+        
+        .btn-opa:hover {
+            background: transparent;
+            color: var(--opa-neon-red);
+            box-shadow: 0 0 25px rgba(215,21,19,0.6);
+            transform: translateY(-2px);
+        }
+    </style>
+</header>

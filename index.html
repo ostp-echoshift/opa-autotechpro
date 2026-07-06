@@ -1,0 +1,534 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPA AutoTechPro | Ingeniería Automotriz de Precisión</title>
+    
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/img/ui/background.png">
+</head>
+<body>
+    <canvas id="quantumCanvas" style="position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:-1;"></canvas>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <i class="fas fa-tag"></i> <span>Diagnóstico Computarizado</span>
+                <i class="fas fa-truck" style="margin-left: 40px;"></i> <span>Servicio Especializado</span>
+            </div>
+            <div class="social-info">
+                <i class="fas fa-star"></i> <span>OPA AUTOTECHPRO</span>
+                <i class="fas fa-certificate" style="margin-left: 40px; color: #D71513;"></i> <span>Desde 2020</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="brand-container">
+                <div class="logo-container">
+                    <img src="assets/img/ui/logo_opa_autotechpro.png" alt="OPA AutoTechPro" class="empresa-logo">
+                </div>
+                <div class="title-decoration">
+                    <i class="fas fa-bolt"></i>
+                    <h2>AUTOTECHPRO</h2>
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <p class="subtitle">ESPECIALISTAS EN <span>BMW ° MERCEDES ° AUDI</span></p>
+            </div>
+            <div class="header-badge">
+                <div class="badge-content">
+                    <span class="badge-number">24/7</span>
+                    <span class="badge-text">Siempre<br>Contigo</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom-decoration">
+            <div class="line"></div>
+            <i class="fas fa-cog"></i>
+            <div class="line"></div>
+        </div>
+        <div class="empresa-badge">
+            <i class="fas fa-info-circle"></i>
+            <span>Estás en: Página Principal</span>
+            <a href="funnel.html" class="badge-link">
+                <i class="fas fa-calendar-check"></i> Agendar Cita
+            </a>
+        </div>
+    </header>
+
+    <nav class="empresa-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>INICIO</span>
+            </a>
+            <a href="servicios/mecanica-general.html" class="nav-item">
+                <i class="fas fa-wrench"></i>
+                <span>SERVICIOS</span>
+            </a>
+            <a href="#ubicacion" class="nav-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>UBICACIÓN</span>
+            </a>
+            <a href="#contacto" class="nav-item">
+                <i class="fas fa-headset"></i>
+                <span>CONTACTO</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="empresa-container">
+        
+        <section class="empresa-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2 class="hero-title-empresa">OPA <span>AUTOTECHPRO</span></h2>
+                <p class="hero-subtitle">MÁS QUE UN TALLER, INGENIERÍA AUTOMOTRIZ DE PRECISIÓN</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-value">+500</span>
+                        <span class="stat-label">VEHÍCULOS ATENDIDOS</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-value">+1000</span>
+                        <span class="stat-label">REPARACIONES EXITOSAS</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-label">SOPORTE EN LÍNEA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="valores-section">
+            <h2 class="section-title"><i class="fas fa-diamond"></i> NUESTROS VALORES <i class="fas fa-diamond"></i></h2>
+            <div class="valores-grid">
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3>PRECISIÓN</h3>
+                    <p>Cada diagnóstico y reparación se ejecuta con tolerancias de micras. Tecnología de punta para tu vehículo.</p>
+                </div>
+                
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>CONFIANZA</h3>
+                    <p>Todas nuestras reparaciones son documentadas y garantizadas. Transparencia total en cada servicio.</p>
+                </div>
+                
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>INNOVACIÓN</h3>
+                    <p>Escáneres multimarca, bancos de prueba y herramientas especializadas para vehículos europeos y asiáticos.</p>
+                </div>
+                
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>COMPROMISO</h3>
+                    <p>Cada vehículo que ingresa a nuestro taller recibe el mismo nivel de excelencia, sin importar la complejidad.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="historia-section">
+            <div class="historia-grid">
+                <div class="historia-imagen">
+                    <div class="imagen-frame">
+                        <img src="assets/img/ui/logo_opa_autotechpro.png" alt="OPA AutoTechPro" class="historia-logo">
+                        <div class="imagen-overlay">
+                            <span>FUNDADO EN 2020</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="historia-contenido">
+                    <h2 class="section-title-left"><i class="fas fa-history"></i> NUESTRA HISTORIA</h2>
+                    <p class="historia-texto">
+                        <strong>OPA AutoTechPro</strong> nació en 2020 de la necesidad de un grupo de ingenieros automotrices que buscaban un taller especializado en vehículos europeos con diagnóstico de precisión, pero se encontraban con servicios genéricos y falta de transparencia.
+                    </p>
+                    <p class="historia-texto">
+                        Lo que comenzó como un taller especializado en Ciudad de México, hoy es un referente en reparación de motores diésel, transmisiones automáticas y sistemas electrónicos para marcas premium. Cada vehículo que llega a nuestras instalaciones es diagnosticado, documentado y reparado con el mismo rigor que si fuera nuestro.
+                    </p>
+                    <p class="historia-texto">
+                        Hoy, gracias a la confianza de cientos de clientes en todo el país, hemos expandido nuestros servicios a más de 4 especialidades técnicas, todas con garantía escrita y respaldo técnico certificado.
+                    </p>
+                    
+                    <div class="historia-firma">
+                        <img src="assets/img/ui/logo_opa_autotechpro.png" alt="OPA" class="firma-logo">
+                        <span>— EQUIPO OPA AUTOTECHPRO</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicios-section">
+            <h2 class="section-title"><i class="fas fa-tools"></i> LO QUE OFRECEMOS <i class="fas fa-tools"></i></h2>
+            <div class="servicios-grid">
+                
+                <!-- Card 1: Diagnóstico Computarizado -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="assets/img/ui/diagnostico.png" alt="Diagnóstico Computarizado">
+                    </div>
+                    <h3>DIAGNÓSTICO COMPUTARIZADO</h3>
+                    <p>Escaneo multimarca con equipos Bosch y Launch. Identificamos fallas eléctricas, mecánicas y electrónicas con precisión.</p>
+                </div>
+                
+                <!-- Card 2: Motor Mayor -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="assets/img/ui/rep-motor.png" alt="Motor Mayor">
+                    </div>
+                    <h3>MOTOR MAYOR</h3>
+                    <p>Rectificación de bancada y cabezal, anillado, asentado de válvulas y ensamblaje con torquímetro calibrado.</p>
+                </div>
+                
+                <!-- Card 3: Transmisiones Automáticas -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="assets/img/ui/diesel.png" alt="Transmisiones Automáticas">
+                    </div>
+                    <h3>TRANSMISIONES AUTOMÁTICAS</h3>
+                    <p>Rebuild completo de cajas CVT, DSG y planetarias. Cambio de ATF por máquina y calibración de puntos de cambio.</p>
+                </div>
+                
+                <!-- Card 4: Garantía Escrita -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="assets/img/ui/frenos.png" alt="Garantía Escrita">
+                    </div>
+                    <h3>GARANTÍA ESCRITA</h3>
+                    <p>Todos nuestros servicios incluyen garantía documentada. Repuestos originales o de calidad OEM certificados.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="equipo-section">
+            <h2 class="section-title"><i class="fas fa-user-tie"></i> CONOCE AL EQUIPO <i class="fas fa-user-tie"></i></h2>
+            <div class="equipo-grid">
+                <div class="equipo-card">
+                    <div class="equipo-imagen">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>ING. ROBERTO M.</h3>
+                    <p class="equipo-cargo">JEFE DE TALLER / ESPECIALISTA DIÉSEL</p>
+                    <p class="equipo-desc">15 años de experiencia en motores diésel Common Rail. Certificado en sistemas BMW y Mercedes.</p>
+                    <div class="equipo-social">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="equipo-card">
+                    <div class="equipo-imagen">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>TEC. CARLOS R.</h3>
+                    <p class="equipo-cargo">ESPECIALISTA EN TRANSMISIONES</p>
+                    <p class="equipo-desc">Certificado en rebuild de cajas automáticas CVT, DSG y planetarias. 10 años de experiencia.</p>
+                    <div class="equipo-social">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="equipo-card">
+                    <div class="equipo-imagen">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>TEC. MIGUEL Á.</h3>
+                    <p class="equipo-cargo">MOTOR MAYOR / RECTIFICACIÓN</p>
+                    <p class="equipo-desc">Especialista en rectificación y ensamblaje de motores. Control de tolerancias con micrómetro digital.</p>
+                    <div class="equipo-social">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonios-section">
+            <h2 class="section-title"><i class="fas fa-quote-right"></i> LO QUE DICEN NUESTROS CLIENTES <i class="fas fa-quote-left"></i></h2>
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="testimonio-estrellas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-texto">"Llevé mi BMW 320d con un problema en el turbo. Lo diagnosticaron en 30 minutos, me mostraron el proceso completo y quedó perfecto. 100% confiables."</p>
+                    <p class="testimonio-autor">— LUIS F., CDMX</p>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-estrellas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-texto">"Mi Jetta TDI tenía fallas en la transmisión. En la agencia me pedían 3 semanas y un ojo de la cara. En OPA lo repararon en 5 días con garantía escrita. Increíble."</p>
+                    <p class="testimonio-autor">— ANA P., MONTERREY</p>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-estrellas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-texto">"El mejor taller para vehículos europeos. Me asesoraron por WhatsApp, me mandaron fotos del proceso y el servicio fue impecable. Totalmente recomendado."</p>
+                    <p class="testimonio-autor">— ROBERTO M., GUADALAJARA</p>
+                </div>
+            </div>
+        </section>
+
+            <!-- SECCIÓN DE UBICACIÓN -->
+            <section id="ubicacion" class="location-section">
+                <div class="location-header">
+                    <h3><i class="fas fa-map-marked-alt"></i> VISÍTANOS</h3>
+                    <p>Zapopan, Jalisco - Abiertos 24/7 para consultas</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="location-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-pin"></i>
+                            <div>
+                                <strong>DIRECCIÓN:</strong>
+                                <span>Santa Fe #157, Villas de Nuevo México</span>
+                                <span>C.P. 45160 - Zapopan, Jalisco</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>HORARIO TALLER:</strong>
+                                <span>Lunes a Viernes: 8:00 - 18:00</span>
+                                <span>Sábados: 9:00 - 14:00</span>
+                                <span style="color: var(--primary);">WhatsApp: 24 HRS.</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>TELÉFONO:</strong>
+                                <span>+52 1 33 222 38585</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>EMAIL:</strong>
+                                <span>contacto@opa-autotechpro.com</span>
+                            </div>
+                        </div>
+
+                        <div class="location-actions">
+                            <a href="https://maps.app.goo.gl/pa4WmNCTBcQtuGkv5" target="_blank" class="map-btn">
+                                <i class="fas fa-directions"></i> CÓMO LLEGAR
+                            </a>
+                            <a href="https://wa.me/5213322238585" target="_blank" class="whatsapp-btn-empresa">
+                                <i class="fab fa-whatsapp"></i> WHATSAPP
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="location-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.8!2d-103.45!3d20.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sSta.%20Fe%20157%2C%20Villas%20de%20Nuevo%20M%C3%A9xico%2C%2045160%20Zapopan%2C%20Jal.!5e0!3m2!1ses-419!2smx!4v1234567890"
+                            width="100%"
+                            height="300"
+                            style="border:0; border-radius: 15px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            title="Mapa OPA AutoTechPro - Zapopan">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN DE CONTACTO RÁPIDO -->
+            <section id="contacto" class="contacto-section">
+                <div class="contacto-grid">
+                    <div class="contacto-info">
+                        <h2><i class="fas fa-headset"></i> ¿HABLAMOS?</h2>
+                        <p>Respuesta inmediata por WhatsApp. Estamos aquí para ayudarte.</p>
+                        <div class="contacto-metodos">
+                            <a href="https://wa.me/5213322238585" target="_blank" class="contacto-wa">
+                                <i class="fab fa-whatsapp"></i> +52 1 33 222 38585
+                            </a>
+                            <a href="tel:+5213322238585" class="contacto-tel">
+                                <i class="fas fa-phone-alt"></i> +52 1 33 222 38585
+                            </a>
+                            <a href="mailto:contacto@opa-autotechpro.com" class="contacto-email">
+                                <i class="fas fa-envelope"></i> contacto@opa-autotechpro.com
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contacto-qr">
+                        <div class="qr-placeholder">
+                            <img src="assets/img/ui/logo_opa_autotechpro.png" alt="OPA AutoTechPro" class="qr-logo">
+                            <span>CONTACTO<br>DIRECTO</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- WhatsApp Floating Button -->
+        <div style="position: fixed; bottom: 30px; right: 30px; z-index: 1000;">
+            <a href="https://wa.me/5213322238585" target="_blank" 
+               style="display: flex; align-items: center; gap: 10px; background: #25D366; color: white; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-family: var(--font-body); font-weight: 600; box-shadow: 0 5px 20px rgba(37,211,102,0.4); transition: all 0.3s; animation: whatsappPulse 2s infinite;">
+                <i class="fab fa-whatsapp" style="font-size: 1.8rem;"></i>
+                <span style="font-size: 0.9rem;">¿Necesitas ayuda?</span>
+            </a>
+        </div>
+
+        <style>
+        @keyframes whatsappPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        </style>
+
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <img src="assets/img/ui/logo_opa_autotechpro.png" alt="OPA AutoTechPro" class="footer-logo">
+                        <div class="footer-brand-text">
+                            <h3>OPA<span>AUTOTECHPRO</span></h3>
+                            <p>Ingeniería Automotriz de Precisión</p>
+                            <p style="color: var(--text-light); font-size: 0.8rem; margin-top: 0.5rem;">
+                                <strong>Técnico Responsable:</strong> Oscar Preciado Aguilar
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="link-group">
+                            <h4>ENLACES</h4>
+                            <ul>
+                                <li><a href="index.html">Inicio</a></li>
+                                <li><a href="servicios/mecanica-general.html">Servicios</a></li>
+                                <li><a href="#ubicacion">Ubicación</a></li>
+                                <li><a href="#contacto">Contacto</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="link-group">
+                            <h4>CONTACTO</h4>
+                            <ul>
+                                <li><i class="fas fa-map-marker-alt"></i> Santa Fe #157</li>
+                                <li>Villas de Nuevo México</li>
+                                <li>C.P. 45160 - Zapopan, Jal.</li>
+                                <li><i class="fas fa-phone-alt"></i> +52 1 33 222 38585</li>
+                                <li><i class="fab fa-whatsapp"></i> WhatsApp: 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <h4>SÍGUENOS</h4>
+                        <div class="social-icons">
+                            <a href="https://wa.me/5213322238585" target="_blank" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" title="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://maps.app.goo.gl/pa4WmNCTBcQtuGkv5" target="_blank" class="map-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; background: linear-gradient(135deg, var(--primary), #580300); color: var(--dark-bg); text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s;">
+                                <i class="fas fa-directions"></i> CÓMO LLEGAR
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="footer-bottom-content">
+                        <p>© 2026 OPA AutoTechPro - Oscar Preciado Aguilar. Todos los derechos reservados.</p>
+                        <div class="footer-badges">
+                            <span class="badge"><i class="fas fa-check-circle"></i> Servicio Certificado</span>
+                            <span class="badge"><i class="fas fa-shield-alt"></i> Garantía Escrita</span>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const canvas = document.getElementById('quantumCanvas');
+            if (!canvas) return;
+            
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            
+            const particles = [];
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2 + 0.5,
+                    speed: Math.random() * 0.3 + 0.1,
+                    color: Math.random() > 0.5 ? 'rgba(215, 21, 19, 0.1)' : 'rgba(88, 3, 0, 0.1)'
+                });
+            }
+            
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                particles.forEach(particle => {
+                    particle.y += particle.speed;
+                    if (particle.y > canvas.height) {
+                        particle.y = 0;
+                        particle.x = Math.random() * canvas.width;
+                    }
+                    
+                    ctx.beginPath();
+                    ctx.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
+                    ctx.fillStyle = particle.color;
+                    ctx.fill();
+                });
+                
+                requestAnimationFrame(animate);
+            }
+            
+            animate();
+            
+            window.addEventListener('resize', function() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            });
+        });
+
+        function copyAddress() {
+            const address = "Ciudad de México, C.P. 01000, México";
+            navigator.clipboard.writeText(address).then(() => {
+                alert("📍 Dirección copiada: " + address);
+            }).catch(err => {
+                console.error("Error al copiar: ", err);
+            });
+        }
+    </script>
+</body>
+</html>

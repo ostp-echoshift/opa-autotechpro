@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPA AutoTechPro | Agendar Cita</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <div id="loader-overlay">
+        <span class="opa-metal-text" style="font-size: 1.5rem;">SYSTEM READY</span>
+        <div class="scan-bar"></div>
+    </div>
+    
+    <!-- @@INCLUDE layout/header.html -->
+    
+    <main class="container-hud">
+        <section class="tech-panel" style="max-width: 700px; margin: 3rem auto;">
+            <h1 style="font-size: 2rem; text-align: center; margin-bottom: 0.5rem;">AGENDAR SERVICIO</h1>
+            <div class="neon-line"></div>
+            
+            <form id="appointment-form" style="display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem;">
+                <div>
+                    <label style="display: block; color: var(--opa-silver); font-family: var(--font-display); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Nombre Completo</label>
+                    <input type="text" required style="width: 100%; padding: 12px; background: rgba(45,1,0,0.3); border: 1px solid var(--opa-dark-red); color: var(--opa-silver); font-family: var(--font-body); outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--opa-neon-red)'" onblur="this.style.borderColor='var(--opa-dark-red)'">
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div>
+                        <label style="display: block; color: var(--opa-silver); font-family: var(--font-display); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Telefono</label>
+                        <input type="tel" required style="width: 100%; padding: 12px; background: rgba(45,1,0,0.3); border: 1px solid var(--opa-dark-red); color: var(--opa-silver); font-family: var(--font-body); outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--opa-neon-red)'" onblur="this.style.borderColor='var(--opa-dark-red)'">
+                    </div>
+                    <div>
+                        <label style="display: block; color: var(--opa-silver); font-family: var(--font-display); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Vehiculo / Modelo</label>
+                        <input type="text" required style="width: 100%; padding: 12px; background: rgba(45,1,0,0.3); border: 1px solid var(--opa-dark-red); color: var(--opa-silver); font-family: var(--font-body); outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--opa-neon-red)'" onblur="this.style.borderColor='var(--opa-dark-red)'">
+                    </div>
+                </div>
+                
+                <div>
+                    <label style="display: block; color: var(--opa-silver); font-family: var(--font-display); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Servicio Requerido</label>
+                    <select required style="width: 100%; padding: 12px; background: rgba(45,1,0,0.3); border: 1px solid var(--opa-dark-red); color: var(--opa-silver); font-family: var(--font-body); outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--opa-neon-red)'" onblur="this.style.borderColor='var(--opa-dark-red)'">
+                        <option value="">Seleccionar servicio...</option>
+                        <option value="mecanica">Mecanica General</option>
+                        <option value="transmision">Transmision Automatica</option>
+                        <option value="frenos">Frenos y Suspension</option>
+                        <option value="motor-mayor">Motor Mayor</option>
+                        <option value="diagnostico">Diagnostico Especializado</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label style="display: block; color: var(--opa-silver); font-family: var(--font-display); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Descripcion del Problema</label>
+                    <textarea rows="4" style="width: 100%; padding: 12px; background: rgba(45,1,0,0.3); border: 1px solid var(--opa-dark-red); color: var(--opa-silver); font-family: var(--font-body); outline: none; resize: vertical; transition: 0.3s;" onfocus="this.style.borderColor='var(--opa-neon-red)'" onblur="this.style.borderColor='var(--opa-dark-red)'"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-opa" style="width: 100%; margin-top: 1rem;">CONFIRMAR CITA</button>
+            </form>
+        </section>
+    </main>
+    
+    <!-- @@INCLUDE layout/footer.html -->
+    
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/validation.js"></script>
+</body>
+</html>
